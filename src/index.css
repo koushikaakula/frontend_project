@@ -1,0 +1,92 @@
+/* --- General Page --- */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #0f172a; /* dark navy background */
+  color: #e2e8f0; /* light gray text */
+}
+
+.min-h-screen {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* --- Header --- */
+.header {
+  background: linear-gradient(90deg, #1e293b, #0f172a); /* gradient dark header */
+  text-align: center;
+  padding: 2rem 1rem;
+  border-bottom: 2px solid #334155;
+}
+
+.header h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #f8fafc; /* bright white title */
+  margin: 0;
+}
+
+.header .sub-text {
+  font-size: 1.1rem;
+  color: #94a3b8; /* soft gray subtext */
+  margin-top: 0.5rem;
+}
+
+/* --- Navbar Buttons --- */
+.navbar {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  background-color: #1e293b;
+  padding: 1rem;
+  border-bottom: 1px solid #334155;
+}
+
+.btn {
+  background-color: #3b82f6; /* blue button */
+  color: white;
+  padding: 0.7rem 1.5rem;
+  text-decoration: none;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #2563eb; /* darker blue on hover */
+}
+
+/* --- Dashboard --- */
+main {
+  background-color: #0f172a;
+  padding: 2rem 4rem;
+}
+
+.dashboard-title {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: #f1f5f9;
+}
+
+.dashboard-list {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+}
+
+.dashboard-list li {
+  margin-bottom: 0.6rem;
+  font-size: 1.1rem;
+  color: #cbd5e1;
+}
+
+/* --- Footer --- */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #1e293b;
+  color: #64748b;
+  font-size: 0.9rem;
+  border-top: 1px solid #334155;
+}
